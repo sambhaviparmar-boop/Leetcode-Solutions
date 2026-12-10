@@ -673,6 +673,7 @@
 | [0226-invert-binary-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -693,6 +694,7 @@
 | [0226-invert-binary-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -713,4 +715,5 @@
 |  |
 | ------- |
 | [0450-delete-node-in-a-bst](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0450-delete-node-in-a-bst) |
+| [0700-search-in-a-binary-search-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
