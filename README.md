@@ -635,6 +635,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Doubly-Linked List
 |  |
@@ -686,6 +687,7 @@
 | [0450-delete-node-in-a-bst](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Tree
 |  |
@@ -710,6 +712,7 @@
 | [0450-delete-node-in-a-bst](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Breadth-First Search
 |  |
@@ -723,6 +726,7 @@
 | [0112-path-sum](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## DP on Trees
 |  |
@@ -735,6 +739,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Geometry
 |  |
 | ------- |
