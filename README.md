@@ -641,6 +641,7 @@
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0841-keys-and-rooms](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0841-keys-and-rooms) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Doubly-Linked List
 |  |
@@ -736,6 +737,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0841-keys-and-rooms](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0841-keys-and-rooms) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## DP on Trees
 |  |
@@ -759,4 +761,8 @@
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
+## Graph Theory
+|  |
+| ------- |
+| [0841-keys-and-rooms](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0841-keys-and-rooms) |
 <!---LeetCode Topics End-->
