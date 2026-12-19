@@ -285,6 +285,7 @@
 | [0912-sort-an-array](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1329-sort-the-matrix-diagonally](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/1329-sort-the-matrix-diagonally) |
 | [2418-sort-the-people](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/2418-sort-the-people) |
 ## Prefix Sum
@@ -646,6 +647,7 @@
 | [0783-minimum-distance-between-bst-nodes](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0797-all-paths-from-source-to-target](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0841-keys-and-rooms) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Doubly-Linked List
 |  |
@@ -701,6 +703,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Tree
 |  |
@@ -729,6 +732,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Breadth-First Search
 |  |
@@ -761,6 +765,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/sambhaviparmar-boop/Leetcode-Solutions/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Geometry
 |  |
 | ------- |
