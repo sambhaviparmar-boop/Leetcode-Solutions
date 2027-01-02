@@ -1,6 +1,6 @@
 class Solution {
     public int fun(int n, Integer[] dp) {      
-        if(n <= 3){
+        if(n <= 2){
             return n;
         }   
         if(dp[n] != null) return dp[n];
