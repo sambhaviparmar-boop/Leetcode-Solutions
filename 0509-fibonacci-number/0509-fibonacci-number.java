@@ -1,22 +1,27 @@
 class Solution {
+
+    public int fibo(int n, ArrayList<Integer> dp) {
+        if (n <= 1)
+            return n;
+
+        if (dp.get(n) != -1)
+            return dp.get(n);
+
+        int ans = fibo(n - 1 , dp) + fibo(n - 2 , dp);
+        
+        dp.set(n , ans);
+        return ans;
+    }
+
     public int fib(int n) {
 
-        int[] hoo = new int [n+1];
-        
-        if(n == 1 || n==0){
-            return n;
+        ArrayList<Integer> dp = new ArrayList<>();
+
+           for (int i = 0; i <= n; i++) {
+            dp.add(-1);
         }
 
-     
-        hoo[1] = 1;
 
-       for(int i = 2; i< hoo.length ; i++){
-
-       hoo[i] = hoo[i-1] + hoo[i-2];
-         
-       }
-
- return hoo[n];
-        
+       return fibo(n, dp);
     }
 }
